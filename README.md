@@ -14,4 +14,4 @@ An independent, AI-assisted single-author portfolio project for a fictional supp
 | [Merged main](https://github.com/Andrei09071108/github-actions-automation/actions/runs/45895220263) | push | 6ec8c17 | success |
 | [Manual dispatch](https://github.com/Andrei09071108/github-actions-automation/actions/runs/45895261446) | workflow_dispatch | 6ec8c17 | success |
 
-Run `python -m unittest discover -s tests -v` to reproduce the four checks. See the [setup guide](docs/setup.md), [workflow guide](docs/ci-workflow.md), [failure diagnosis](docs/failure-diagnosis.md) and [handover](docs/handover.md). The workflow runs tests only. There is no production deployment.
+Run `python -m unittest discover -s tests -v` to reproduce the four original checks and three checks around a custom 12-hour deadline. See the [setup guide](docs/setup.md), [workflow guide](docs/ci-workflow.md), [failure diagnosis](docs/failure-diagnosis.md) and [handover](docs/handover.md). The workflow runs tests only. There is no production deployment.
